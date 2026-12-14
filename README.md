@@ -2,7 +2,7 @@
 
 An exploratory data analysis (EDA) of a movies dataset that asks one question: **which features are most strongly related to a film's gross earnings?** The project cleans the data, visualises budget vs gross, and uses Pearson correlation matrices and heatmaps to compare numeric and encoded categorical features.
 
-![Correlation heatmap of numeric movie features](visuals/correlation_heatmap_numeric.png)
+![Correlation heatmap of numeric movie features](Visuals/correlation_heatmap_numeric.png)
 
 ## Project Overview
 
