@@ -75,11 +75,11 @@ The relationship between production budget and gross revenue was examined using 
 
 **Budget vs. Gross Revenue**
 
-![Budget vs gross scatter plot](../visuals/budget_vs_gross_scatter.png)
+![Budget vs gross scatter plot](../Visuals/budget_vs_gross_scatter.png)
 
 **Budget vs. Gross Revenue with Regression Line**
 
-![Budget vs gross with regression line](../visuals/budget_vs_gross_regplot.png)
+![Budget vs gross with regression line](../Visuals/budget_vs_gross_regplot.png)
 
 The visualisations indicate a positive relationship between production budgets and gross revenue. Films with larger budgets generally tend to achieve higher box office earnings, although substantial variation exists across individual productions.
 
@@ -129,7 +129,7 @@ To explore additional relationships, categorical variables were converted into n
 
 **Correlation Heatmap – Encoded Variables**
 
-![Correlation matrix, all columns encoded](../visuals/correlation_heatmap_encoded.png)
+![Correlation matrix, all columns encoded](../Visuals/correlation_heatmap_encoded.png)
 
 The analysis identified the following variable pairs with correlation coefficients above 0.5.
 
