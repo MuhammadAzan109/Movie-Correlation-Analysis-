@@ -22,7 +22,7 @@ An exploratory data analysis (EDA) of a movies dataset that asks one question: *
 - **Top 5 highest-grossing films** in the data: Avatar (\$2.85B), Avengers: Endgame (\$2.80B), Titanic (\$2.20B), Star Wars: The Force Awakens (\$2.07B), Avengers: Infinity War (\$2.05B).
 
 <p align="center">
-  <img src="visuals/budget_vs_gross_regplot.png" width="620" alt="budget_vs_gross_regplot.png">
+  <img src="Visuals/budget_vs_gross_regplot.png" width="620" alt="budget_vs_gross_regplot.png">
 </p>
 
 Details, tables and caveats are in [`reports/project_report.md`](reports/project_report.md).
